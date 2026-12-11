@@ -1258,6 +1258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/ArPriCode/Data_Structures_Algorithms_and_Analysis_Design_of_Algorithms/tree/master/0181-employees-earning-more-than-their-managers) |
 | [1484-group-sold-products-by-the-date](https://github.com/ArPriCode/Leetcode_B/tree/master/1484-group-sold-products-by-the-date) |
 | [1693-daily-leads-and-partners](https://github.com/ArPriCode/Leetcode_B/tree/master/1693-daily-leads-and-partners) |
 ## Nim Game
