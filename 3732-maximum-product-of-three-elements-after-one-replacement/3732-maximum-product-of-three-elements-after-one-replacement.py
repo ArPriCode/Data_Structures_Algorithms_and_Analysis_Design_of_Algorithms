@@ -6,3 +6,4 @@ class Solution(object):
         ll = max(ll, nums[0] * -100000 * nums[n - 1])
         ll = max(ll, nums[0] * nums[1] * 100000)
         return ll
+        
