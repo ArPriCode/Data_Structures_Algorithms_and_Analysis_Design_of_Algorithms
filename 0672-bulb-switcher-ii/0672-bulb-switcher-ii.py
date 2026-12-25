@@ -1,7 +1,5 @@
-class Solution(object):
-    def flipLights(self, n, presses):
-        if n == 0:
-            return 0
+class Solution:
+    def flipLights(self, n: int, presses: int) -> int:
         if presses == 0:
             return 1
         if n == 1:
@@ -10,7 +8,6 @@ class Solution(object):
             return 3 if presses == 1 else 4
         if presses == 1:
             return 4
-        elif presses == 2:
+        if presses == 2:
             return 7
-        else:
-            return 8
+        return 8
